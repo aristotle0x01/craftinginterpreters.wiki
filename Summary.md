@@ -37,3 +37,18 @@ Since the grammar is recursive—note how grouping, unary,
 and binary all refer back to expression—our data structure 
 will form a tree. Since this structure represents the syntax 
 of our language, it’s called a syntax tree.
+
+## 11. closures
+```
+var a = "global";
+{
+  fun showA() {
+    print a;
+  }
+
+  showA();
+  var a = "block";
+  showA();
+}
+```
+using resolution to decide once and for all to avoid the subtle error in this case
